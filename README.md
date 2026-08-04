@@ -9,3 +9,16 @@ Conteúdos da apresentação "DevOps + MCP Servers: integrações com Inteligên
 | MCP Oficial do draw.io | `https://mcp.draw.io/mcp` | https://github.com/jgraph/drawio-mcp |
 | MCP Oficial do Excalidraw | `https://mcp.excalidraw.com` | https://github.com/excalidraw/excalidraw-mcp |
 | Extensão Oficial do Mermaid (inclui MCP Server) | - | https://marketplace.visualstudio.com/items?itemName=MermaidChart.vscode-mermaid-chart |
+
+
+https://github.com/renatogroffe/azuredevops-mcp-vscode-githubcopilot
+
+
+## Referências
+- Model Context Protocol (MCP): https://github.com/modelcontextprotocol
+- Microsoft Agent Framework: https://learn.microsoft.com/en-us/agent-framework/overview/?pivots=programming-language-csharp
+- GitHub Copilot: https://github.com/features/copilot?locale=pt-br
+- Docker MCP Catalog: https://hub.docker.com/mcp
+- OWASP MCP Top 10: https://owasp.org/www-project-mcp-top-10/
+- APIsec MCP Discovery and Audit: https://github.com/apisec-inc/mcp-audit
+- Certificações Gratuitas APIsec University: https://www.apisecuniversity.com/courses
