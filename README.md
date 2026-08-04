@@ -6,7 +6,7 @@ Conteúdos da apresentação "DevOps + MCP Servers: integrações com Inteligên
 | Descrição | Comando / URL de Ativação | Link |
 |-----------|---------------------------|------|
 | MCP Oficial do Azure DevOps | Instruções em: https://github.com/renatogroffe/azuredevops-mcp-vscode-githubcopilot | https://github.com/microsoft/azure-devops-mcp |
-| MCP Oficial do GitHub | https://github.com/github/github-mcp-server#install-in-vs-code | https://github.com/github/github-mcp-server |
+| MCP Oficial do GitHub | Instruções em: https://github.com/github/github-mcp-server#install-in-vs-code | https://github.com/github/github-mcp-server |
 | MCP Oficial do Microsoft Learn | `https://learn.microsoft.com/api/mcp` | https://github.com/microsoftdocs/mcp |
 | MCP Oficial do draw.io | `https://mcp.draw.io/mcp` | https://github.com/jgraph/drawio-mcp |
 | MCP Oficial do Excalidraw | `https://mcp.excalidraw.com` | https://github.com/excalidraw/excalidraw-mcp |
