@@ -24,3 +24,7 @@ Conteúdos da apresentação "DevOps + MCP Servers: integrações com Inteligên
 - OWASP MCP Top 10: https://owasp.org/www-project-mcp-top-10/
 - APIsec MCP Discovery and Audit: https://github.com/apisec-inc/mcp-audit
 - Certificações Gratuitas APIsec University: https://www.apisecuniversity.com/courses
+
+---
+
+https://recrutatech.com.br/ingresso/techsummit0826_2
