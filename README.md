@@ -28,3 +28,5 @@ Conteúdos da apresentação "DevOps + MCP Servers: integrações com Inteligên
 ---
 
 https://recrutatech.com.br/ingresso/techsummit0826_2
+
+40 pessoas
