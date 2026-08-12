@@ -1,5 +1,5 @@
 # devops-mcp-servers_tech-summit-2026-08
-Conteúdos da apresentação "DevOps + MCP Servers: integrações com Inteligência Artificial para auxiliar em tarefas do dia a dia!".
+Conteúdos da apresentação "DevOps + MCP Servers: integrações com Inteligência Artificial para auxiliar em tarefas do dia a dia!". Tecnologias e tópicos abordados: MCP, Inteligência Artificial, DevOps, LLMs, Azure DevOps, GitHub, Docker, Kubernetes, Grafana, NuGet, Microsoft Learn, draw.io, Mermaid, Excalidraw...
 
 ## MCP Servers úteis para Profissionais envolvidos com DevOps
 
