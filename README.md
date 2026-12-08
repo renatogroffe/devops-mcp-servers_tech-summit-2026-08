@@ -66,3 +66,5 @@ Deixo aqui meus agradecimentos à **Cilene Danta** por todo o apoio para que par
 ![Renato e Milton palestrando 7](img/renato-milton-07.jpeg)
 
 ![Renato e Milton palestrando 8](img/renato-milton-08.jpg)
+
+![Renato e Milton palestrando 9](img/renato-milton-09.jpeg)
