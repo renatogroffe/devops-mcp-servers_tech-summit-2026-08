@@ -51,5 +51,4 @@ Deixo aqui meus agradecimentos à **Cilene Danta** por todo o apoio para que par
 
 ---
 
-
-
+![Renato e Milton palestrando 1](img/renato-milton-01.jpg)
